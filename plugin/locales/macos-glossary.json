@@ -1,0 +1,14 @@
+{
+  "macos.recovery": "Kurtarma",
+  "macos.utilitiesTerminal": "İzlenceler › Terminal",
+  "macos.appsUtilitiesTerminal": "Uygulamalar › İzlenceler › Terminal",
+  "macos.reinstallMacOS": "Yeniden Yükle: macOS",
+  "macos.diskUtility": "Disk İzlencesi",
+  "macos.showAllDevices": "Görüntü › Tüm Aygıtları Göster",
+  "macos.erase": "Sil",
+  "macos.volume": "Disk Bölümü",
+  "macos.guidPartitionMap": "GUID Bölüntü Haritası",
+  "macos.setupAssistant": "Ayarlama Yardımcısı",
+  "macos.otherSignInSetUpLater": "Diğer Giriş Yapma Seçenekleri › Daha Sonra Ayarla",
+  "macos.finder": "Finder"
+}

@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "id": "community.lang.tr-tr",
+  "version": "1.0.0",
+  "name": {
+    "tr-TR": "Türkçe dil paketi"
+  },
+  "description": {
+    "tr-TR": "Reims-Go için Türkçe arayüz sağlar."
+  },
+  "publisher": "tbsagdic",
+  "license": "Apache-2.0",
+  "icon": {
+    "tone": "sky",
+    "svg": "icon.svg"
+  },
+  "homepage": "https://github.com/tbsagdic/reims-go-lang-tr-tr",
+  "engines": {
+    "reims-go": ">=0.3.0",
+    "pluginApi": "^1.0.0"
+  },
+  "contributes": {
+    "locales": [
+      {
+        "locale": "tr-TR",
+        "label": "Türkçe",
+        "fallback": "en-US",
+        "files": {
+          "core": "locales/core.json",
+          "vm": "locales/vm.json",
+          "wizard": "locales/wizard.json",
+          "settings": "locales/settings.json",
+          "plugins": "locales/plugins.json",
+          "native": "locales/native.json",
+          "macosGlossary": "locales/macos-glossary.json"
+        },
+        "pluginOverrides": {
+          "builtin.core": {
+            "manifest": {
+              "name": "Reims-Go Çekirdeği",
+              "description": "Ana makinenin varsayılan görünümü ve temel özellikleri; her zaman açık"
+            }
+          },
+          "builtin.bridge.guest-tools": {
+            "manifest": {
+              "name": "Guest Tools Aktarımı",
+              "description": "Paylaşılan klasörler ve uyanık tutma için ana makine ile konuk arasındaki kanal",
+              "fields": {
+                "vmCard.guest-tools-transport.title": "Guest Tools Köprüsü",
+                "vmCard.guest-tools-transport.value": "Hazır"
+              }
+            }
+          },
+          "builtin.bridge.clipboard": {
+            "manifest": {
+              "name": "Pano Eşitleme",
+              "description": "Kopyalanan metni, ekran görüntülerini ve dosyaları Windows ile macOS arasında eşitler",
+              "fields": {
+                "settings.title": "Pano Eşitleme",
+                "setting.enabled.title": "Pano eşitlemeyi etkinleştir",
+                "setting.direction.title": "Eşitleme yönü",
+                "setting.sync_images.title": "Panodaki görselleri eşitle",
+                "setting.max_image_mb.title": "En büyük görsel boyutu (MB)",
+                "setting.sync_files.title": "Panodaki dosyaları eşitle",
+                "setting.max_file_mb.title": "Dosya aktarım sınırı (MB)",
+                "setting.max_file_mb.description": "macOS’ten Windows’a veya paylaşılan bağlama kullanılamadığında her yapıştırmanın toplam boyutunu sınırlar.",
+                "vmCard.clipboard-sync.title": "Pano Eşitleme",
+                "vmCard.clipboard-sync.value": "Etkin"
+              }
+            }
+          },
+          "builtin.input": {
+            "manifest": {
+              "name": "Ana Makine Giriş Hizmeti ve IME Köprüsü",
+              "description": "Windows giriş yöntemiyle sanal makineye doğrudan yazmanızı sağlar"
+            }
+          },
+          "builtin.network.npcap": {
+            "manifest": {
+              "name": "Npcap Ağ Köprüsü",
+              "description": "Npcap ile her sanal makine için fiziksel çıkış köprüleme ve çalışırken çıkış değiştirme"
+            }
+          },
+          "builtin.computer-use": {
+            "manifest": {
+              "name": "Bilgisayar Kullanımı",
+              "description": "Ana makine konsolunun sanal makine ekranlarına, imleçlerine ve klavyelerine erişimini sıraya koyar"
+            }
+          },
+          "builtin.downloader.parallel": {
+            "manifest": {
+              "name": "Paralel İndirme Hızlandırıcı",
+              "description": "macOS yükleyicileri ve çalışma zamanları için saf Go ile yazılmış, çok bağlantılı yerleşik HTTP Range indiricisi (varsayılan olarak doğrudan bağlantı, harici pencere yok)",
+              "fields": {
+                "settings.title": "Paralel İndirme Hızlandırıcı",
+                "setting.proxy_mode.title": "Ağ modu",
+                "setting.proxy_mode.description": "Doğrudan, tam Apple CDN hızı için vekil sunucuları atlar; Otomatik, Apple CDN için doğrudan bağlantı, diğerleri için sistem vekil sunucusunu kullanır",
+                "setting.connections.title": "Eşzamanlı bağlantı sayısı",
+                "setting.connections.description": "Birbirinden bağımsız eşzamanlı HTTP Range bağlantılarının sayısı",
+                "setting.stall_timeout_sec.title": "Bağlantı başına takılma zaman aşımı (sn)",
+                "setting.stall_timeout_sec.description": "Bu süre içinde veri gelmezse bağlantıyı otomatik olarak kesip yeniden kurar"
+              }
+            }
+          },
+          "builtin.macos.app-window": {
+            "manifest": {
+              "name": "macOS Uygulama Pencereleri",
+              "description": "Etkin macOS uygulamasını ayrı bir Windows penceresinde görüntüleyin ve denetleyin",
+              "fields": {
+                "menu.open.title": "Uygulamayı ayrı pencerede aç"
+              }
+            }
+          },
+          "builtin.guest.macos": {
+            "manifest": {
+              "name": "macOS Sanal Makine Desteği",
+              "description": "macOS konuk sürücüsü, başlatma hazırlığı, yükleme rehberi ve ana makine uyumluluk çözümleri",
+              "fields": {
+                "settings.title": "macOS sanal makineleri",
+                "setting.install_guide.title": "Sanal makine penceresinde yükleme rehberi",
+                "setting.install_guide.description": "Sanal makine penceresinin yanında adım adım macOS yükleme ve kurtarma yönergeleri gösterir",
+                "setting.whpx_fallback.title": "WHPX uyumluluk yedeği",
+                "setting.whpx_fallback.description": "Ana makine iç içe sanallaştırma özelliğini reddettiğinde kernel-irqchip=off ekleyerek ilk açılıştaki çökmeyi önler. Yalnızca sorun giderirken kapatın",
+                "setting.win10_cold_reboot.title": "Windows 10 soğuk yeniden başlatma çözümü",
+                "setting.win10_cold_reboot.description": "Windows 10’da macOS yeniden başladıktan sonra sanal makineyi tekrar başlatır. Yalnızca sorun giderirken kapatın"
+              }
+            }
+          },
+          "builtin.images.macos": {
+            "manifest": {
+              "name": "macOS İmajları",
+              "description": "Apple’ın resmî macOS imajlarına göz atın, indirin ve yönetin",
+              "fields": {
+                "imageSource.macos.title": "macOS",
+                "imageSource.macos.description": "Apple’ın resmî macOS imajları"
+              }
+            }
+          },
+          "builtin.macos.autoinstall": {
+            "manifest": {
+              "name": "macOS Otomatik Yükleme Yardımcısı",
+              "description": "Yerel OCR, görüntü yoklamaları ve bildirimsel durum makinesiyle, bulut API’si kullanmadan katılımsız çevrimdışı ilk macOS yüklemesi",
+              "fields": {
+                "settings.title": "macOS Otomatik Yükleme",
+                "setting.account_password.title": "Hesap parolası (yalnızca yükleme)",
+                "setting.account_password.description": "Ana makine tarafından şifrelenir, yalnızca hesap formuna yazılır ve masaüstü görününce varsayılan olarak silinir",
+                "setting.ocr_backend.title": "Yerel OCR arka ucu",
+                "setting.ocr_backend.description": "Varsayılan olarak yerleşik Windows OCR’ı kullanır; dil paketi eksikse isteğe bağlı RapidOCR ONNX yedeği devreye girer",
+                "setting.custom_ocr_mirror.title": "RapidOCR için özel HTTPS yansı öneki",
+                "setting.custom_ocr_mirror.description": "Ana makine onayı ve SHA-256 doğrulamasından sonra RapidOCR yedek modellerini indirmek için kullanılan isteğe bağlı HTTPS yansı öneki"
+              }
+            }
+          },
+          "builtin.driver.stambha": {
+            "manifest": {
+              "name": "macOS ARM64 (Önizleme)"
+            }
+          },
+          "builtin.driver.apple-vz": {
+            "manifest": {
+              "name": "macOS (Apple sanallaştırması)",
+              "description": "ARM64 macOS sanal makinelerini Apple silicon üzerinde çalıştırır"
+            }
+          }
+        }
+      }
+    ]
+  }
+}
